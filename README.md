@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+
+# FORMA Studio
+
+A modern, responsive creative agency website built with Next.js and Tailwind CSS.
+
+## About the Project
+
+FORMA Studio is a creative agency website designed to showcase digital services, creative work, and provide an easy way for potential clients to get in touch.
+
+## Features
+
+- Modern and responsive design
+- Interactive navigation bar
+- Animated service cards
+- Interactive portfolio project cards
+- Contact form with input validation
+- Responsive footer
+- Smooth animations and transitions
+- Mobile-friendly layout
+
+## Services
+
+- UI/UX Design
+- Web Development
+- Branding
+- Digital Marketing
+
+## Technologies Used
+
+- Next.js
+- React.js
+- JavaScript
+- Tailwind CSS
+- CSS Animations
+- Lucide React Icons
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Akalya0504/forma-studio.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd forma-studio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+src/
+  app/
+    components/
+      Navbar.js
+      Services.js
+      Portfolio.js
+      Contact.js
+      Footer.js
+    page.js
+    layout.js
+    globals.css
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Author
 
-## Deploy on Vercel
+**Akalya A.**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+GitHub: https://github.com/Akalya0504
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Portfolio: https://akalya0504.github.io/my-portfolio/
